@@ -1,0 +1,51 @@
+Here are 5 flashcards and 5 multiple-choice questions based on the provided notes:
+
+**Flashcards**
+
+1. Q: What is the central point of all AI activities and systems?
+A: They think and make systems think.
+2. Q: Who defined AI as the branch of computer science that is concerned with the automation of intelligent behavior?
+A: Luger (1993)
+3. Q: What is the name of the hypothetical program described by McCarthy in 1958 that can be seen as the first complete AI system?
+A: Advice Taker
+4. Q: What is the name of the test proposed by Alan Turing to determine whether a machine can think?
+A: The Turing Test
+5. Q: What is the main difference between strong AI and weak AI?
+A: Strong AI can truly solve problems, while weak AI can only reason and solve problems in a limited domain.
+
+**Multiple-Choice Questions**
+
+1. Q: What is the primary goal of Artificial Intelligence?
+A) To develop computer programs that can only perform mundane tasks
+B) To create machines that can think and make decisions like humans
+C) To improve the performance of existing computer systems
+D) To develop new programming languages
+Answer: B) To create machines that can think and make decisions like humans
+
+2. Q: Which of the following disciplines provides a base for AI by providing theories of the relationship between the physical brain and the mental mind?
+A) Mathematics
+B) Economics
+C) Philosophy
+D) Neuroscience
+Answer: C) Philosophy
+
+3. Q: What is the name of the computer chess program that defeated the world chess champion, Garry Kasparov, in 1997?
+A) Deep Blue
+B) AlphaGo
+C) Stockfish
+D) Leela Chess Zero
+Answer: A) Deep Blue
+
+4. Q: What is the main difference between human brains and machines?
+A) Brains are digital, while machines are analog
+B) Brains are modular and serial, while machines are massively parallel
+C) Brains use content-addressable memory, while machines access information by polling its precise memory address
+D) Brains have fixed speed specifications, while machines do not
+Answer: C) Brains use content-addressable memory, while machines access information by polling its precise memory address
+
+5. Q: What is the main application of AI in the field of data analysis?
+A) To develop new data visualization tools
+B) To improve the performance of existing databases
+C) To perceive patterns in data that humans cannot
+D) To develop new data mining algorithms
+Answer: C) To perceive patterns in data that humans cannot

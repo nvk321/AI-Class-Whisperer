@@ -1,0 +1,55 @@
+Here are the flashcards and multiple-choice questions based on the notes:
+
+**Flashcards**
+
+Q: What is the primary goal of Artificial Intelligence?
+A: To make machines intelligent so that they can behave like humans.
+
+Q: What is Knowledge Representation in AI?
+A: Ways to provide initial knowledge to a machine.
+
+Q: What is the Turing Test?
+A: A test where a human evaluator engages in natural language conversations with both a human and a machine, without knowing which is which.
+
+Q: What are the capabilities required for a computer to behave intelligently?
+A: Natural language processing, Knowledge representation, Automated reasoning, and Machine learning.
+
+Q: What is Deep Learning in AI?
+A: A type of Machine Learning.
+
+**Multiple Choice Questions**
+
+Q: What is the name of the language used in practicals for Artificial Intelligence?
+A) Prolog
+B) Python
+C) Java
+D) C++
+Answer: A) Prolog
+
+Q: According to the Turing Test, what is the condition for a machine to be considered intelligent?
+A) It can only understand natural language
+B) It can only process knowledge
+C) The evaluator cannot distinguish between the human and the machine
+D) It can only learn from data
+Answer: C) The evaluator cannot distinguish between the human and the machine
+
+Q: What is the term for a program that behaves by sensing a particular condition in AI?
+A) Agent
+B) Robot
+C) Machine
+D) Computer
+Answer: A) Agent
+
+Q: What is the category of AI that includes Deep Learning?
+A) Natural Language Processing
+B) Knowledge Representation
+C) Machine Learning
+D) Automated Reasoning
+Answer: C) Machine Learning
+
+Q: What is the purpose of Captchas in websites?
+A) To provide a combination of random states
+B) To check the intelligence of a machine
+C) To block robots from accessing the website
+D) To provide a secure login system
+Answer: A) To provide a combination of random states

@@ -1,0 +1,41 @@
+**Exam-Ready Summary: Introduction to Artificial Intelligence & Machine Learning**
+
+**Key Points:**
+
+1. **Definition of AI**: AI is the branch of computer science that deals with the automation of intelligent behavior, including tasks such as decision-making, problem-solving, and learning.
+2. **Types of AI**: Strong AI (human-like intelligence) and Weak AI (narrow or specialized intelligence).
+3. **Foundations of AI**: Philosophy, mathematics, economics, neuroscience, and psychology contribute to the development of AI.
+4. **History of AI**: The field of AI began in the 1940s and 1950s, with key milestones including the development of the first AI program, ELIZA, and the introduction of the term "Artificial Intelligence" in 1956.
+5. **Current Trends in AI**: Autonomous planning and scheduling, game playing, autonomous control, and diagnosis are some of the current applications of AI.
+6. **Human vs. Machine**: Comparison of human and machine intelligence, including differences in brain function, memory, and processing speed.
+7. **Intelligent Systems**: Examples of intelligent systems that have contributed to the development of AI, including MACSYMA, DENDRAL, and MYCIN.
+8. **AI Techniques**: Methods that exploit knowledge to capture generalizations and situations, such as modeling human performance and enabling computers to understand human reasoning.
+9. **Criteria for Success**: The Turing Test is a proposed method for determining whether a machine is intelligent.
+10. **Features of AI**: AI is a science and engineering discipline that aims to make intelligent machines, with applications in areas such as cyber security, face recognition, data analysis, and transportation.
+
+**Example Questions:**
+
+1. What is the definition of Artificial Intelligence?
+2. What are the two types of AI, and how do they differ?
+3. What are some of the foundations of AI, and how do they contribute to the development of the field?
+4. What are some of the current trends and applications of AI?
+5. How do human and machine intelligence differ, and what are the implications of these differences?
+6. What is the Turing Test, and how is it used to determine whether a machine is intelligent?
+7. What are some of the features and applications of AI, and how is it expected to impact various industries and aspects of human life?
+8. How does AI differ from Data Science, and what are the key differences between the two fields?
+
+**Key Terms:**
+
+* Artificial Intelligence (AI)
+* Machine Learning (ML)
+* Strong AI
+* Weak AI
+* Turing Test
+* Human vs. Machine
+* Intelligent Systems
+* AI Techniques
+* Criteria for Success
+* Features of AI
+* Data Science
+
+Note: This summary is based on the provided notes and is intended to provide a concise overview of the key points and concepts covered in the unit. It is not exhaustive, and students are encouraged to review the original notes and textbook for a more comprehensive understanding of the material.

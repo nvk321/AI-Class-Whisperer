@@ -1,0 +1,43 @@
+**Introduction to Artificial Intelligence and Machine Learning**
+
+Artificial Intelligence (AI) involves developing computer programs that can perform human-like mental activities, such as reasoning, problem-solving, and learning. The field of AI aims to create intelligent entities that can think and make decisions like humans. Various definitions of AI have been proposed, including the automation of intelligent behavior, the study of how to make computers do things that people are better at, and the simulation of human intelligence by machines.
+
+**Foundations of AI**
+
+The foundation of AI has been contributed to by various disciplines, including philosophy, mathematics, economics, neuroscience, and psychology. These disciplines provide a base for AI by providing theories of the relationship between the physical brain and the mental mind, rules for drawing valid conclusions, and techniques to deal with uncertain information.
+
+**Types of AI**
+
+There are two types of AI: strong AI and weak AI. Strong AI can be categorized into human-like AI, which thinks and reasons like a human mind, and non-human-like AI, which develops a totally non-human sense and way of thinking and reasoning. Weak AI, on the other hand, deals with the creation of computer-based AI that can't truly solve problems, but can reason and solve problems only in a limited domain.
+
+**History of AI**
+
+The history of AI dates back to the period of 1943 to 1955, when the first AI thoughts were formally put forward by McCulloch and Walter Pitts. The field of AI has since progressed, with the development of various AI systems, including MACSYMA, DENDRAL, and MYCIN.
+
+**Current Trends in AI**
+
+Current trends in AI include autonomous planning and scheduling, game playing, autonomous control, and diagnosis. AI is also being used in various applications, such as data analysis, transport, and cybersecurity.
+
+**Human vs Machine**
+
+There are several differences between human brains and machines, including the fact that brains are analog, while machines are digital, and that brains use content-addressable memory, while machines access information in memory by polling its precise memory address.
+
+**AI Problems**
+
+AI problems can be categorized into mundane tasks, formal tasks, and expert tasks. The problem areas where AI is flourishing most as a practical discipline are primarily domains that require only specialized expertise without the assistance of common sense knowledge.
+
+**AI Techniques**
+
+An AI technique is a method that exploits knowledge that is represented so that knowledge captures generalizations and situations that share properties which can be grouped together. The level of modeling in AI includes testing psychological theories of human performance, enabling computers to understand human reasoning, and exploiting what knowledge we can collect from people.
+
+**Criteria for Success**
+
+One of the most important questions to answer in any scientific or engineering research project is "How will we know if we have succeeded?" In AI, we have to ask ourselves how we will know if we have constructed a machine that is intelligent. The Turing Test is a proposed method to determine whether a machine can think.
+
+**Features of Artificial Intelligence**
+
+AI can be formed as "The science and engineering of making intelligent machines, especially intelligent computer programs." It is the simulation of human intelligence by machines. AI has demonstrated unprecedented growth and will impact every sphere of human life.
+
+**Comparison of AI with Data Science**
+
+Data science and artificial intelligence are most commonly used interchangeably, while data science may contribute to some aspects of AI, it does not reflect all of it. AI is used in the field of data science for its operations. The scope, purpose, type of data, tools, applications, process, techniques, operational requirements, and preferred skill-set are all important factors to consider when comparing AI and Data Science.

@@ -1,0 +1,31 @@
+**Concise Summary: Artificial Intelligence (AI)**
+
+**Key Points:**
+
+1. **Definition of AI**: Making machines intelligent to behave like humans through programming in logic.
+2. **Components of AI**:
+	* Knowledge representation
+	* Natural language processing
+	* Logic building (using rules like distributive and transitive law)
+	* Adoptability to current environment (using sensors and tools)
+3. **Turing Test**: A test to evaluate machine intelligence by engaging in natural language conversations with a human evaluator.
+4. **Types of Turing Test**:
+	* Frontest AI
+	* Total Turing Test (with visual representation)
+5. **Tools to check intelligence**: Calthas, soft bots, robots, and Captchas.
+6. **Capabilities of intelligent computers**:
+	* Natural language processing
+	* Knowledge representation
+	* Automated reasoning (feeding logic)
+	* Machine learning (remembering logic)
+7. **Agents**: Programs that sense and act on a given environment, using machine learning and other AI capabilities.
+8. **Deep Learning**: A type of machine learning used to understand agent behavior.
+
+**Example Questions:**
+
+1. What is the main goal of Artificial Intelligence, and how is it achieved?
+2. Describe the components of AI and their significance.
+3. Explain the Turing Test and its importance in evaluating machine intelligence.
+4. What are the capabilities required for a computer to behave intelligently?
+5. How do agents use machine learning and other AI capabilities to sense and act on their environment?
+6. What is the difference between machine learning and deep learning in the context of AI?

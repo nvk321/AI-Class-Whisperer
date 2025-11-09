@@ -1,0 +1,509 @@
+5/30/25, 10:19 AM
+1.1
+1.1.1
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+Prof.
+Mahesh shinde
+Unit 1: Introduction to NIML
+Supervisor's Name
+Pg./Suppl.No:1
+Signature & Date
+Date: 0
+Roll No.
+The concept of AI
+Many human mental activities such as developing
+computer programs, working out mathematics engaging
+in commonsense reasoning, understanding languages.
+& interpreting it
+said to demand
+"
+even driving
+Intelligence".
+an automobile are
+• It performs task such as diagnose discase, solve
+quadratic equations, understand human speech &
+natural language text.
+-
+.
+•
+9
+The central point of all such activities &
+system is that "
+"
+How
+How to think" OR rather than
+to make system think"..
+The field AI not just attempts to understand but
+also it builds integligent entities.
+vacious Definitions
+of
+AI:-
+AI may be defined as the branch of computer
+science that is concerned with the automation
+of intelligent behaviour (Luger
+systems that thinks like human.
+1993)
+The automation of activities that we associates
+with human thinking
+activities such as devision
+making, problem solving, learing ". (Bellman -1978)
+The study of how to make computers do things
+at which, at moment, people are better" (Rich & Knight
+1991)
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+1/13
+5/30/25, 10:19 AM
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+1.1.2
+Supervisor's Name
+Signature & Date
+Roll No
+Pg/Suppl.No: 2
+Date:
+The study of metal faculties through use of
+computational models. (charniak & McDermott - 1985)
+The Foundation of AI
+contributed ideas, viewpoints & techniques to AI.
+i) philosophy provides base to AI by providing.
+theories of relationship bet" physical brain & mental
+mind, rules for drawing valid conclusions.
+ii) Mathematics gives strong base to AI to develope
+concerte & formal rules for drawing valid conclusions
+various methods for date computation & teckniques
+to deal with uncertain information.
+111) Economics support AI to make decisions so as
+to maximize pay off & make decisions under
+uncertain information (circumstances)
+1v) Neuroscience give information which is related
+to ↑ brain processing which helps AI to develope.
+date processing theories.
+NV) phychology provides strong concepts of how
+humans & animals think & act which helps A1
+for developing process of thinking & actions.
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+2/13
+5/30/25, 10:19 AM
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+1.1.3
+Supervisor's Name
+Signature & Date
+Roll No.
+Pg./Suppl.No3
+Date:
+له
+The strong and weak AI:.
+1
+After taking brief look at various deciplines that
+Contribute towards AI.
+now let us look at the
+concept of strong & weak AJ which also gives.
+basic foundations for developing automated systems.
+Strong AI
+This concept was put forward by john.searle
+in 1980
+1980 in his article" Minds, Brains & programs"
+Strong AI can be categorised as
+i) Human like .AJ
+- In which the computer
+Program thinks & reasons much like a human mind.
+11) Non-human like AI :- In which the computer program
+develops a totally non-human sensience & a
+non-human way of thinking & reasoning.
+'
+b7
+Weak A1
+:-
+It research deals with the creation
+reason &
+of some
+암
+form of computer-based AI that can't truly
+solve problems. They can reason & solve
+problems only in a limited domain, such a machine
+would, in some ways, act as if it were intelli.
+gent, but it would not posses true intelligente.
+a
+Depending on how one desfines one's goals,
+moderate amount of progress has been made in
+weak A1.
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+3/13
+5/30/25, 10:19 AM
+Supervisor's Name
+Signature & Date
+Roll No.
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+Pg./Suppl.No:4
+Date:
+1.2
+The History of AI:-
+AI was done in the period of 1943 to 1955. The first
+AI thoughts were formally put by men Mcculloch &
+Walter pitts (1943). Their idea of AI was based
+on three theories, firstly basic pasy cology,
+secondly formal analysis of propositional logic & third.
+was Turing's theory of computation.
+.
+.
+Later Donald Hebb in 1949 demonstrated simple updatting
+Jule for modifying connection strengths between newsons.
+His rule called Hebbian learning which is considered
+to be great influencial model in AI.
+In 1958 Mccarthy published a
+a paper entitled
+programs with common sense, in which he described
+Advice Taker, a hypothetical program that can be seen
+as first complete. Al system.
+• In 1965, Weizenbaum's ELIZA Program appeared
+to conduct a serious conversation on any topic. by
+basically borrowing & manipulating sentemões given by
+a human.
+In 1981,
+1
+Japanese announced 5th generation project
+a 10 year plan to build intelligent computers running
+PROLOG. US also formed the micro electronics
+& computer technology corporation (MCC) for research
+in AJ.
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+4/13
+5/30/25, 10:19 AM
+Supervisor's Name
+Signature & Date
+Roll No.
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+Pq/Suppl.Nor
+Date
+1.3
+•
+4
+In 1970s more, research were done. by Psychologists
+on newsal networks which continued in 1980s.
+Judea pearls (1988) Probabilistic. Reasoning in
+intelligent systems led to a new acceptance of probabilities
+theory in AJ.
+In 1987
+SOAR was
+a complete agent architecture called
+work out by Allan Newell, John Laired
+& Paul Rosenbloom).
+AI. systems have become so common in web based
+applications that the "bot" suffix has entered in
+everyday language.
+Current Trends in A1. (What AI com do Today?)
+1] Autonomous planning & scheduling
+NASA's Remote Agent Program became that first
+on board autonomous planning program to control the
+scheduling of operations for space, craft. such remote
+agents can do task of defecting diagnosisng
+recovering from problems as they occured.
+2] Game playing :-
+&
+A computer chess program by JBM named as
+Deep blue defeated world chess champion (carry.
+kasparov in exhibition match in 1997.
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+5/13
+5/30/25, 10:19 AM
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+1.4
+Supervisor's Name
+Signature & Date
+Roll No.
+Pg./Suppl.No:
+Date:
+such type of gaming programs can be developed
+using AI techniques.
+3) Autonomous control:-
+.
+to
+stear car
+The ALVINN computer vision system was trained
+to keep it following a lane. It was
+made to travel 2850 miles in which 98% of time
+control was with system & only 2% of time human
+took over. AI can give more theories. to develop
+such systems.
+4] Diagnosis:-
+•
+Heckermen (1991) describes a case where a a leading
+expert on lymph node pathology scoffs at program's
+diagnosis of an difficult case. If such diagnostic
+are developed. using AI then highly accurate
+diagnosis can be made.
+Programs
+$
+Human Vs machine: -
+Comparisons between Human and Machines.
+D Brains are analogue; machines are digital.
+2) The brain uses content-addressable memory;
+In machines are modutar information in memory
+is accessed by polling its precise memory
+address.
+This is known as byte- addressable memory.
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+6/13
+5/30/25, 10:19 AM
+1.5
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+Supervisor's Name
+Signature & Date
+Roll No.
+Pg./Suppl.No:7
+Date:
+3) The brain is a massively parallel machine.
+machines are modular and serial.
+4) Processing speed is not fixed in brain; machine
+has fixed speed specification.
+5) Brains short
+-
+term memory is not like RAM.
+6) No hardware/ software distiction can be made with
+respect to brain or mind.
+7) synapses are for more complex than electrical logic
+gates.
+8) The brain is a self-organizing system.
+9) Brain have bodies, the brain is much, much digged
+than any [current] machine.
+List of intelligent systems Influential in AI:-
+D MACSYMA - Advised user on how to solve complex
+maths problems.
+2) DENDRAL - Advised user on how to interpret output
+from a mass speetograph.
+3) DELTA :- Locomotive engineering.
+4) Drilling Advisor - oilfield prospecting.
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+7/13
+5/30/25, 10:19 AM
+F
+Supervisor's Name
+Signature & Date
+Roll No.
+1.6
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+Pg/Suppl No
+Date:
+5 Exper Tax.
+-
+Tax minimisation advice.
+O
+6) XSEL computer sales.
+1) MY CIN -
+Diagnosed blood infections of sort that
+might be contracted in hospital.
+8) CROP Advisor - Developed by ICI to advise cereal
+grain farmers on appropriate fectilizers & presti-
+cides for their farms.
+AI Problem:-
+• As AI research progressed and Hechniques for
+handling larger amounts of world knowledge were
+developed in dealing with problem solving in specialized
+domains such as medical diagnosis & Chemical analysis
+The tasks that are targets of works in AI can be
+categorised as follows:.
+1) Mundance tasks - perception, natural language.
+i) Formal tasks -
+Games
+2) Export tasks - Engineering, scientific analysis.
+The problems areas where now AI is flourishing
+most as practical discipline are primarily domains.
+that require only specialized expertise without
+assistance of commonsense knowledge.
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+8/13
+5/30/25, 10:19 AM
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+Supervisor's Name
+Signature & Date
+Roll No.
+Pg./Suppl.Nog
+Date:
+1.8
+١٠٩
+1.10
+What is an AI Technique?
+An AI technique is a method that exploits know
+ledge that is represented so that knowledge captures
+generalizations & situations that share properties
+which can be grouped together, rather than being
+allowed seperate representation.
+•
+The Level of model :-
+Reasons for modeling human performance for
+these kind of tasks.
+To test psychological theories of human perfer-
+mance eg. PARRY program written for this reason
+which exploited a model of human paranoid behaviour
+to simulate conversational behaviour of paranoid person.
+I
+.
+To
+enable computer to understand human reasoning
+To exploit what knowledge we can collect from
+People.
+criteria for Success:-
+in
+One of the most important questions to answer
+any
+scientific or engineering research project is
+"How will we know if we have successted 2 "
+AI we have to ask ourselves
+how will we know
+if we have constructed a machine that is intelligent?
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+9/13
+5/30/25, 10:19 AM
+Supervisor's Name
+Signature & Date
+Roll No.
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+Pg/Suppl No to
+Date:
+1.13
+.
+•
+To measure
+the progress we use proposed method
+known as Turing Test. Alan Turing suggested this
+method to determine whether the machine can think.
+Feature of Artificial Intelligence:-
+The Al
+• AI can be formed as " The science & engineering.
+of making intelligent machines especially intelligent
+computer programs.
+It is simulation of human intelligence by machines
+AJ has demonstrated unprecedented growth.
+AJ will impact every sphere of human life.
+*
+one can expect an increase in quality of work of
+search engines & machine translation
+cybee saccurity:-
+In near future AI application in cyber security
+will ensure in curbing hackers. The incidence of
+cybercrime is an issue that has been escalating
+through the years. It costs enterprises in term
+of brand image as well as material cost. credit
+card fraudery is one of the most prevalent
+cybercrimes. Despite there being detection techniques
+they still prove to be ineffective in
+curbing
+hackers.
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+10/13
+5/30/25, 10:19 AM
+Supervisor's Name
+Signature & Date
+Roll No.
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+Pg./Suppl.No: |
+Date:
+*
+*
+Face Recognition :-
+The launch of iphone x with face recognition.
+feature was a step towards AI. Future.
+In coming years, iphone users might be to unlock
+their phones by looking into the front camera.
+It might become possible to detect whether a
+person is stressed or angry or any required emotional
+aspect
+Data Analysis:-
+AI
+humans cannot:
+will benefit business in field of Data Analysis.
+AI would be able to perceive patterns in data that
+This enables business's to target
+the right customers for product. An example of
+this is the partnership between IBM and Fluid."
+*
+Fluid
+, a digital retail company uses watson - an Al
+application created by IBM for insightful product
+recommendation to its customers.
+Transports
+A7- guided transport will no longer be just a fantasy
+but reality. self driving cars have already populated
+a drivet is required at the
+the market
+however
+wheels for safety purpose.
+.. Machine learning will be crucial in ensuring that
+these automated vechicles operate smoothly &
+efficiently and essor free.
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+11/13
+5/30/25, 10:19 AM
+Supervisor's Name
+Signature & Date
+Roll No.
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+Pg./Suppl.No: 12
+Date:
+1.14
+comparison of A1 with Data science
+1 Data Science :-
+• Data science & Artificial Intelligence are most
+commonly used interchangeably, while Data science.
+may contribute to some aspects of AZ, it does
+not reflect all of it. AI is used in field of
+data science for its operations.
+"
+The data used for emalysis can some mainy.
+different sources & presented in various formats.
+Data Science involves various underlying fields
+like statistics, Mathematics, & programming. Therefore
+a data scientist is required to be proficient in
+them in order to understand trends & patterns
+in data.
+2] Artificial Intelligence:
+AI is wide ranging branch of computer science.
+concerned reasoning, learning, planning & creativity.
+A1 enables technical systems to perceive their
+environmental deal with what they perceive,
+solve problems. I act to achieve a specific goal.
+• A1 is intelligence that is processed by machines.
+It is modeled after natural intelligence that is
+prosessed by animals & humans
+use of algorithms to perform autonomous actions.
+AI makes the
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+12/13
+5/30/25, 10:19 AM
+Supervisor's Name
+Signature & Date
+Roll No.
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+Pg./Suppl.No:13
+Date:
+AI VS Data science.
+For data scientist, AZ is a tool or procedure.
+This procedure sits at top of other methodologies.
+used for analysing data. Various roles & requirements
+of company also highlight key differences bein A2
+& Data science.
+• The patterns in data & applying predictive models to
+generate future insights.
+D scope
+11) purpose
+111) Type of Data
+(IV) Tools.
+(v) Applications
+NI) process
+(VD) Techniques.
+Vill) operationed Requirement
+1x) preferred skill-set.
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+13/13

@@ -1,0 +1,97 @@
+Here is the cleaned and refined text:
+
+**Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning**
+
+**1.1 Introduction to Artificial Intelligence & Machine Learning**
+
+Professor: Mahesh Shinde
+
+The concept of AI refers to many human mental activities such as developing computer programs, working out mathematics, engaging in commonsense reasoning, understanding languages, and interpreting them. These activities are said to demand "intelligence." Even driving an automobile is considered an intelligent activity.
+
+The central point of all such activities and systems is that they think and make decisions. The field of AI not only attempts to understand but also builds intelligent entities.
+
+**Definitions of AI:**
+
+* AI may be defined as the branch of computer science that is concerned with the automation of intelligent behavior (Luger, 1993).
+* The automation of activities that we associate with human thinking, such as decision-making, problem-solving, and learning (Bellman, 1978).
+* The study of how to make computers do things at which, at the moment, people are better (Rich & Knight, 1991).
+
+**1.1.2 The Foundation of AI**
+
+Various disciplines have contributed ideas, viewpoints, and techniques to AI, including:
+
+1. Philosophy: provides the base to AI by providing theories of the relationship between the physical brain and mental mind, and rules for drawing valid conclusions.
+2. Mathematics: gives a strong base to AI to develop concrete and formal rules for drawing valid conclusions, various methods for data computation, and techniques to deal with uncertain information.
+3. Economics: supports AI to make decisions to maximize payoff and make decisions under uncertain circumstances.
+4. Neuroscience: provides information related to brain processing, which helps AI develop data processing theories.
+5. Psychology: provides strong concepts of how humans and animals think and act, which helps AI develop processes of thinking and actions.
+
+**1.1.3 Strong and Weak AI**
+
+After taking a brief look at various disciplines that contribute towards AI, let us look at the concept of strong and weak AI, which also gives basic foundations for developing automated systems.
+
+* Strong AI: This concept was put forward by John Searle in 1980. Strong AI can be categorized as:
+	+ Human-like AI: In which the computer program thinks and reasons much like a human mind.
+	+ Non-human like AI: In which the computer program develops a totally non-human sentience and a non-human way of thinking and reasoning.
+* Weak AI: Research deals with the creation of some form of computer-based AI that can't truly solve problems. They can reason and solve problems only in a limited domain.
+
+**1.2 The History of AI**
+
+AI was done in the period of 1943 to 1955. The first AI thoughts were formally put by Warren McCulloch and Walter Pitts (1943). Their idea of AI was based on three theories: basic physiology, formal analysis of propositional logic, and Turing's theory of computation.
+
+**1.3 Current Trends in AI**
+
+1. Autonomous planning and scheduling: NASA's Remote Agent Program became the first on-board autonomous planning program to control the scheduling of operations for spacecraft.
+2. Game playing: A computer chess program by IBM named Deep Blue defeated the world chess champion, Garry Kasparov, in an exhibition match in 1997.
+3. Autonomous control: The ALVINN computer vision system was trained to keep a car following a lane.
+4. Diagnosis: AI can give more theories to develop such systems.
+
+**1.4 Human vs. Machine**
+
+Comparisons between human and machines:
+
+1. Brains are analog; machines are digital.
+2. The brain uses content-addressable memory; machines access information in memory by polling its precise memory address.
+3. The brain is a massively parallel machine; machines are modular and serial.
+4. Processing speed is not fixed in the brain; machines have fixed speed specifications.
+5. Brains' short-term memory is not like RAM.
+
+**1.5 List of Intelligent Systems Influential in AI**
+
+1. MACSYMA - Advised users on how to solve complex math problems.
+2. DENDRAL - Advised users on how to interpret output from a mass spectograph.
+3. DELTA - Locomotive engineering.
+4. Drilling Advisor - Oilfield prospecting.
+5. ExperTax - Tax minimization advice.
+6. XSEL - Computer sales.
+7. MYCIN - Diagnosed blood infections.
+8. CROP Advisor - Developed by ICI to advise cereal grain farmers on appropriate fertilizers and pesticides.
+
+**1.6 AI Problem**
+
+As AI research progressed and techniques for handling larger amounts of world knowledge were developed, the tasks that are targets of works in AI can be categorized as follows:
+
+1. Mundane tasks - perception, natural language.
+2. Formal tasks - games.
+3. Expert tasks - engineering, scientific analysis.
+
+**1.8 What is an AI Technique?**
+
+An AI technique is a method that exploits knowledge that is represented so that knowledge captures generalizations and situations that share properties which can be grouped together.
+
+**1.10 Criteria for Success**
+
+One of the most important questions to answer in any scientific or engineering research project is "How will we know if we have succeeded?" In AI, we have to ask ourselves, "How will we know if we have constructed a machine that is intelligent?"
+
+**1.13 Features of Artificial Intelligence**
+
+AI can be formed as "The science and engineering of making intelligent machines, especially intelligent computer programs." It is a simulation of human intelligence by machines. AI has demonstrated unprecedented growth and will impact every sphere of human life.
+
+**1.14 Comparison of AI with Data Science**
+
+1. Data Science: Data science and artificial intelligence are most commonly used interchangeably, while data science may contribute to some aspects of AI, it does not reflect all of it.
+2. Artificial Intelligence: AI is a wide-ranging branch of computer science concerned with reasoning, learning, planning, and creativity. AI enables technical systems to perceive their environment, deal with what they perceive, solve problems, and act to achieve a specific goal.
+
+**AI vs. Data Science**
+
+For data scientists, AI is a tool or procedure that sits at the top of other methodologies used for analyzing data. Various roles and requirements of companies also highlight key differences between AI and data science.

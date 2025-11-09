@@ -1,0 +1,53 @@
+Here are 5 flashcards based on the provided notes:
+
+Q: What is the concept of AI concerned with?
+A: The automation of intelligent behavior, including decision-making, problem-solving, and learning.
+
+Q: What are the two types of AI?
+A: Strong AI and Weak AI.
+
+Q: What is Strong AI?
+A: Strong AI can be categorized as Human-like AI or Non-human like AI, where the computer program thinks and reasons like a human mind or develops a non-human sentience.
+
+Q: What is the main difference between Brains and Machines?
+A: Brains are analog, while machines are digital, and brains use content-addressable memory, while machines access information by polling its precise memory address.
+
+Q: What is the definition of AI according to Rich & Knight (1991)?
+A: The study of how to make computers do things at which, at the moment, people are better.
+
+And here are 5 multiple-choice questions based on the provided notes:
+
+Q: Who put forward the concept of Strong AI in 1980?
+A) Warren McCulloch
+B) John Searle
+C) Walter Pitts
+D) Mahesh Shinde
+Answer: B) John Searle
+
+Q: What is the name of the computer chess program that defeated the world chess champion, Garry Kasparov, in 1997?
+A) Deep Blue
+B) ALVINN
+C) MACSYMA
+D) MYCIN
+Answer: A) Deep Blue
+
+Q: What is the main goal of AI research?
+A) To develop machines that can only reason and solve problems in a limited domain
+B) To understand and build intelligent entities
+C) To develop machines that can only play games
+D) To develop machines that can only interpret languages
+Answer: B) To understand and build intelligent entities
+
+Q: What is the difference between Human-like AI and Non-human like AI?
+A) Human-like AI is digital, while Non-human like AI is analog
+B) Human-like AI thinks and reasons like a human mind, while Non-human like AI develops a non-human sentience
+C) Human-like AI is used for game playing, while Non-human like AI is used for expert tasks
+D) Human-like AI is used for mundane tasks, while Non-human like AI is used for formal tasks
+Answer: B) Human-like AI thinks and reasons like a human mind, while Non-human like AI develops a non-human sentience
+
+Q: What is the definition of AI according to Luger (1993)?
+A) The study of how to make computers do things at which, at the moment, people are better
+B) The branch of computer science that is concerned with the automation of intelligent behavior
+C) The automation of activities that we associate with human thinking, such as decision-making, problem-solving, and learning
+D) The science and engineering of making intelligent machines, especially intelligent computer programs
+Answer: B) The branch of computer science that is concerned with the automation of intelligent behavior

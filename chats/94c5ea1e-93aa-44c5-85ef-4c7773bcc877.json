@@ -1,0 +1,29 @@
+{
+  "id": "94c5ea1e-93aa-44c5-85ef-4c7773bcc877",
+  "messages": [
+    {
+      "role": "user",
+      "text": "What are the various definitions of AI",
+      "time": "2025-11-04T06:14:23.336Z"
+    },
+    {
+      "role": "assistant",
+      "text": "According to the note text, the **\"Various Definitions of AI\"** are:\n> \"AI may be defined as the branch of computer science that is concerned with the automation of intelligent behavior (Luger, 1993). It is the automation of activities that we associate with human thinking, such as decision-making, problem-solving, and learning (Bellman, 1978). It is also the study of how to make computers do things at which, at the moment, people are better (Rich & Knight, 1991)\". \n\nSee #1.1.1 for more information.",
+      "time": "2025-11-04T06:14:34.554Z"
+    },
+    {
+      "role": "user",
+      "text": "explain the term Psychology",
+      "time": "2025-11-04T06:17:01.402Z"
+    },
+    {
+      "role": "assistant",
+      "text": "According to the note text, **\"Psychology provides strong concepts of how humans and animals think and act, which helps AI develop processes of thinking and action.\"** (#1.1.2)",
+      "time": "2025-11-04T06:17:04.927Z"
+    }
+  ],
+  "updatedAt": "2025-11-04T06:17:05.380Z",
+  "noteId": "c16fd6a7-1030-4018-b58a-7edd5439cad9",
+  "context": "May 30, 2025, 10:19 AM\n\n1.1\n1.1.1\nHandwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning\nProfessor Mahesh Shinde\nUnit 1: Introduction to AI and Machine Learning\nSupervisor's Name\nPage/Supplement No: 1\nSignature & Date\nDate: \nRoll No.\n\nThe concept of AI\nMany human mental activities, such as developing computer programs, working out mathematics, engaging in commonsense reasoning, understanding languages, and interpreting them, are said to demand \"intelligence\". Even driving an automobile is an example of such an activity. \nIt performs tasks such as diagnosing diseases, solving quadratic equations, understanding human speech, and natural language text.\n\nThe central point of all such activities and systems is that they think, or rather, make systems think. The field of AI not only attempts to understand but also builds intelligent entities.\n\nVarious Definitions of AI:\nAI may be defined as the branch of computer science that is concerned with the automation of intelligent behavior (Luger, 1993). It is the automation of activities that we associate with human thinking, such as decision-making, problem-solving, and learning (Bellman, 1978). It is also the study of how to make computers do things at which, at the moment, people are better (Rich & Knight, 1991).\n\nhttps://online.fliphtml5.com/tbxyj/frbf/#p=9\nScanned with CamScanner\n1/13\n\nMay 30, 2025, 10:19 AM\nHandwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning\n1.1.2\nSupervisor's Name\nSignature & Date\nRoll No\nPage/Supplement No: 2\nDate:\n\nThe study of mental faculties through the use of computational models (Charniak & McDermott, 1985).\n\nThe Foundation of AI\nVarious fields have contributed ideas, viewpoints, and techniques to AI:\ni) Philosophy provides a base to AI by providing theories of the relationship between the physical brain and the mental mind, and rules for drawing valid conclusions.\nii) Mathematics gives a strong base to AI to develop concrete and formal rules for drawing valid conclusions, various methods for data computation, and techniques to deal with uncertain information.\niii) Economics supports AI to make decisions so as to maximize payoff and make decisions under uncertain circumstances.\niv) Neuroscience gives information related to brain processing, which helps AI develop data processing theories.\nv) Psychology provides strong concepts of how humans and animals think and act, which helps AI develop processes of thinking and action.\n\nhttps://online.fliphtml5.com/tbxyj/frbf/#p=9\nScanned with CamScanner\n2/13",
+  "title": "2025-11-04T06:17:04.927Z"
+}

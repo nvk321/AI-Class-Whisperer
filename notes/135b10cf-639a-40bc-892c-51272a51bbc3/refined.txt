@@ -1,0 +1,41 @@
+CLASSTIME Page No.
+3 Jan, 19
+Ch-1
+Date
+1
+Prolog - language used in practicals. Programming in logic is a science through which we make our machines intelligent so that they can behave like humans, which is known as Artificial Intelligence. The basic idea is the initial thinking process.
+(1) Knowledge representation - ways to provide initial knowledge to a machine.
+(2) Natural language processing - the language used by two different parties (client or server) must be compatible.
+(3) Logic building - we have certain rules to build logic. Without knowledge, a system cannot be intelligent. Examples include the distributive law and transitive law.
+(4) Adoptability to current environment - the machine that adopts to changing situations, using sensors (e.g., camera of robots), activators, and other tools.
+
+Artificial - something which we create by ourselves. 
+SUDO
+
+CLASSTIME Page No.
+Date
+1
+Scheme on which AI is based - thinking humanly and acting humanly.
+
+NOTE:
+Thinking (machine)
+Acting (machine)
+The first test in AI was initiated by Alan Turing. The Turing Test is a test where a human evaluator engages in natural language conversations with both a human and a machine, without knowing which is which. If the evaluator cannot distinguish between the human and the machine, the machine is said to have passed the Turing Test.
+
+The Basic test to interrogates B. 
+(1) Frontest AI.
+(2) Total Turing Test - when we have a visual representation, it becomes a total Turing test.
+
+To check intelligence, we use tools like Calthas, soft bots, and internally robots that are structured like humans. Captchas are provided in combination of numbers, letters, and words for good websites and produce a combination of random states.
+
+Agents - work on AI, sensing and acting on a given environment. The computer must possess the following capabilities to behave intelligently:
+(1) Natural language processing.
+(2) Knowledge representation.
+(3) Automated reasoning (feeding logic).
+(4) Machine learning (remembering the logic).
+
+An agent is a program that behaves by sensing a particular condition. Machine learning is a broad category of AI. 
+
+CLASSTIME Page No.
+Date
+Deep learning is a type of machine learning. To know the behavior of an agent, we need to know the behavior of an ideal agent, which produces ideal behavior.

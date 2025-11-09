@@ -1,0 +1,48 @@
+May 30, 2025, 10:19 AM
+
+1.1
+1.1.1
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+Professor Mahesh Shinde
+Unit 1: Introduction to AI and Machine Learning
+Supervisor's Name
+Page/Supplement No: 1
+Signature & Date
+Date: 
+Roll No.
+
+The concept of AI
+Many human mental activities, such as developing computer programs, working out mathematics, engaging in commonsense reasoning, understanding languages, and interpreting them, are said to demand "intelligence". Even driving an automobile is an example of such an activity. 
+It performs tasks such as diagnosing diseases, solving quadratic equations, understanding human speech, and natural language text.
+
+The central point of all such activities and systems is that they think, or rather, make systems think. The field of AI not only attempts to understand but also builds intelligent entities.
+
+Various Definitions of AI:
+AI may be defined as the branch of computer science that is concerned with the automation of intelligent behavior (Luger, 1993). It is the automation of activities that we associate with human thinking, such as decision-making, problem-solving, and learning (Bellman, 1978). It is also the study of how to make computers do things at which, at the moment, people are better (Rich & Knight, 1991).
+
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+1/13
+
+May 30, 2025, 10:19 AM
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+1.1.2
+Supervisor's Name
+Signature & Date
+Roll No
+Page/Supplement No: 2
+Date:
+
+The study of mental faculties through the use of computational models (Charniak & McDermott, 1985).
+
+The Foundation of AI
+Various fields have contributed ideas, viewpoints, and techniques to AI:
+i) Philosophy provides a base to AI by providing theories of the relationship between the physical brain and the mental mind, and rules for drawing valid conclusions.
+ii) Mathematics gives a strong base to AI to develop concrete and formal rules for drawing valid conclusions, various methods for data computation, and techniques to deal with uncertain information.
+iii) Economics supports AI to make decisions so as to maximize payoff and make decisions under uncertain circumstances.
+iv) Neuroscience gives information related to brain processing, which helps AI develop data processing theories.
+v) Psychology provides strong concepts of how humans and animals think and act, which helps AI develop processes of thinking and action.
+
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+2/13

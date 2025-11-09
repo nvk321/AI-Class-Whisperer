@@ -1,0 +1,132 @@
+CLASSTIME Page No.
+3 Jan, 19
+Ch-1
+Date
+1
+Prolog - language used in practicals.
+{ Programming in logic?
+science through which we make our
+machines intelligent so that they
+mistoom behave like humans. why
+/ Artificial Intelligence.
+{ basic idea is initial thinking process}
+(1) knowledge representation- ways to provide
+Wild initial knowledge to machine.
+ARA
+(2) natural language processing - The language
+used by 2 diff. parties (client orserver)
+must be compatible.
+A
+A
+-paitab at 2140
+(3) logic building - We have certain rules to build
+logie. Without knowledge, a system
+1- distributive law,
+transitive law. do it the A 18.
+12 IA and endom
+Hist
+I can't be intelligent.
+veg-
+(4) Adoptability to current environment - The machine
+at that adopts to changing situations, using
+TA- sensors (eg. camera of robots), activators
+Artificial- something which we create by
+hunder lovel
+Ourselves di
+SUDO
+CLASSTIME Page No.
+Date
+1
+Scheme on which AI is based-
+Thinking
+humanly. Acting humanly ?
+Siga
+NOTE:
+Thinking
+(machine)
+Acting (machine)
+first test in AI was initiated by und ?
+Alan Turing
+bword at your ↓
+( test
+visual
+5 w/o any
+Contact, if A is
+duting-
+able to
+Turing
+Test (no visual contact b/w
+A&B)
+Corporating intelligence)
+A
+B
+ed tume
++
+wish whether interrogater.
+the system/
+machine/system
+2pal
+machine is human or machine, then AI test fails.
+2f A can't distinguish whether Bis human or
+machine, then AI test is successful?
+min A
+Ad Basic test to
+interrogates B.
+02) frontest AI.
+Total turing Testy
+vartpens a dricker - ก
+When we have a visual representation
+*
+0
+mp
+using Java. I
+#Page
+CLASSTIME Page No.
+Date 1
+among A&B, then it becomes a total
+turing test.
+-
+edom
+Calthas → used to check intelligence.
+{soft bots}
+internally robots but structure
+Ingoo mo jo nes like humans
+bjo malunded
+used to differentiate how much good is our
+(bord'
+intelligence.
+Capchas are provided in combination of nos;
+letters, words for good websites.
+produces combination of random states.
+produces combination
+(machine).
+Agents - work on AI. Sensed acts on a given environ-
+The computer must possess the following
+capabilities
+ment
+capabilities to behave intelligently :-
+it Natural language processing.
+(2) knowledge representation.
+(3) Automated reasoning (feeding logic)
+(4) machine Learning (remembering the logic).
+once built.
+Agent - program that behaves by
+sensing a particular
+condition.
+Jam
+(broad category).
+Schlotatio
+AI
+machine
+Learning
+at
+CLASSTIME Trage NO.
+Date
+Deep learning
+Had Hold
+To know behaviour of an agent, we need
+to know behaviour of a national agen
+ideal agent.
+(produces ideal behaviour)
+A no trow
+40.2 osmo9 4

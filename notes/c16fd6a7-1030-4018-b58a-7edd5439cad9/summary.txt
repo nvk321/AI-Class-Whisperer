@@ -1,0 +1,37 @@
+**Exam-Ready Summary: Introduction to Artificial Intelligence & Machine Learning**
+
+**Key Points:**
+
+1. **Definition of AI**: AI is the branch of computer science concerned with automating intelligent behavior, including decision-making, problem-solving, and learning.
+2. **Intelligence**: Intelligence refers to human mental activities such as reasoning, language understanding, and problem-solving.
+3. **Goals of AI**: AI aims to understand and build intelligent entities that can perform tasks that typically require human intelligence.
+4. **Foundations of AI**: AI draws from various fields, including:
+	* Philosophy (theories of mind and brain)
+	* Mathematics (formal rules and data computation)
+	* Economics (decision-making under uncertainty)
+	* Neuroscience (brain processing and data processing theories)
+	* Psychology (human and animal thought processes)
+
+**Example Questions:**
+
+1. What is the primary goal of Artificial Intelligence?
+2. How do you define intelligence in the context of AI?
+3. What fields contribute to the foundation of AI, and how do they contribute?
+4. Provide an example of a task that requires human intelligence and how AI can automate it.
+5. How does neuroscience contribute to the development of AI?
+
+**Important Terms:**
+
+* Artificial Intelligence (AI)
+* Machine Learning
+* Intelligent behavior
+* Automation
+* Decision-making
+* Problem-solving
+* Learning
+
+**Remember:**
+
+* AI is a multidisciplinary field that draws from various areas of study.
+* The goal of AI is to create intelligent entities that can perform tasks that typically require human intelligence.
+* Understanding the foundations of AI is crucial to appreciating its applications and potential.

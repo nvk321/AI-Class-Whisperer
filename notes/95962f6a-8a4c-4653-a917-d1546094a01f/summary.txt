@@ -1,0 +1,48 @@
+**Exam-Ready Summary: Introduction to Artificial Intelligence & Machine Learning**
+
+**Key Points:**
+
+1. **Definition of AI**: AI refers to the automation of intelligent behavior, including decision-making, problem-solving, and learning.
+2. **Foundations of AI**: AI draws from various disciplines, including philosophy, mathematics, economics, neuroscience, and psychology.
+3. **Strong and Weak AI**: Strong AI aims to create human-like intelligence, while weak AI focuses on limited domain-specific problem-solving.
+4. **History of AI**: AI research began in the 1940s, with key milestones including the development of the first AI program and the creation of expert systems.
+5. **Current Trends in AI**: AI is applied in areas such as autonomous planning, game playing, autonomous control, and diagnosis.
+6. **Human vs. Machine**: Humans and machines differ in terms of brain function, memory, and processing speed.
+7. **Intelligent Systems**: Various AI systems have been developed, including MACSYMA, DENDRAL, and MYCIN.
+8. **AI Problem**: AI research targets mundane, formal, and expert tasks, including perception, natural language, and scientific analysis.
+9. **AI Technique**: An AI technique is a method that exploits knowledge to capture generalizations and situations.
+10. **Criteria for Success**: Success in AI is measured by the ability to construct intelligent machines that can perceive, reason, and act.
+
+**Example Questions:**
+
+1. What is the definition of Artificial Intelligence, and how does it relate to human mental activities?
+2. How do strong and weak AI differ, and what are the implications of each approach?
+3. What are some current trends in AI, and how are they being applied in various fields?
+4. How do humans and machines differ in terms of brain function and processing speed?
+5. What is an AI technique, and how is it used to capture generalizations and situations?
+
+**Key Terms:**
+
+* Artificial Intelligence (AI)
+* Machine Learning (ML)
+* Strong AI
+* Weak AI
+* Expert Systems
+* Autonomous Planning
+* Game Playing
+* Autonomous Control
+* Diagnosis
+* Human-Computer Interaction
+
+**Concept Map:**
+
+* AI
+	+ Foundations (philosophy, mathematics, economics, neuroscience, psychology)
+	+ Strong and Weak AI
+	+ History of AI
+	+ Current Trends (autonomous planning, game playing, etc.)
+	+ Human vs. Machine
+	+ Intelligent Systems
+	+ AI Problem
+	+ AI Technique
+	+ Criteria for Success

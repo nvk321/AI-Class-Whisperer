@@ -1,0 +1,86 @@
+5/30/25, 10:19 AM
+1.1
+1.1.1
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+Prof.
+Mahesh shinde
+Unit 1: Introduction to NIML
+Supervisor's Name
+Pg./Suppl.No:1
+Signature & Date
+Date: 0
+Roll No.
+The concept of AI
+Many human mental activities such as developing
+computer programs, working out mathematics engaging
+in commonsense reasoning, understanding languages.
+& interpreting it
+said to demand
+"
+even driving
+Intelligence".
+an automobile are
+• It performs task such as diagnose discase, solve
+quadratic equations, understand human speech &
+natural language text.
+-
+.
+•
+9
+The central point of all such activities &
+system is that "
+"
+How
+How to think" OR rather than
+to make system think"..
+The field AI not just attempts to understand but
+also it builds integligent entities.
+vacious Definitions
+of
+AI:-
+AI may be defined as the branch of computer
+science that is concerned with the automation
+of intelligent behaviour (Luger
+systems that thinks like human.
+1993)
+The automation of activities that we associates
+with human thinking
+activities such as devision
+making, problem solving, learing ". (Bellman -1978)
+The study of how to make computers do things
+at which, at moment, people are better" (Rich & Knight
+1991)
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+1/13
+5/30/25, 10:19 AM
+Handwritten Notes Unit 1 Introduction to Artificial Intelligence & Machine Learning
+1.1.2
+Supervisor's Name
+Signature & Date
+Roll No
+Pg/Suppl.No: 2
+Date:
+The study of metal faculties through use of
+computational models. (charniak & McDermott - 1985)
+The Foundation of AI
+contributed ideas, viewpoints & techniques to AI.
+i) philosophy provides base to AI by providing.
+theories of relationship bet" physical brain & mental
+mind, rules for drawing valid conclusions.
+ii) Mathematics gives strong base to AI to develope
+concerte & formal rules for drawing valid conclusions
+various methods for date computation & teckniques
+to deal with uncertain information.
+111) Economics support AI to make decisions so as
+to maximize pay off & make decisions under
+uncertain information (circumstances)
+1v) Neuroscience give information which is related
+to ↑ brain processing which helps AI to develope.
+date processing theories.
+NV) phychology provides strong concepts of how
+humans & animals think & act which helps A1
+for developing process of thinking & actions.
+https://online.fliphtml5.com/tbxyj/frbf/#p=9
+Scanned with CamScanner
+2/13

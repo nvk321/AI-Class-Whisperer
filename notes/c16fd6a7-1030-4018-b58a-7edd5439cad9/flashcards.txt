@@ -1,0 +1,51 @@
+Here are 5 flashcards and 5 multiple-choice questions based on the provided notes:
+
+**Flashcards:**
+
+1. Q: What is the central point of activities and systems in the field of AI?
+A: They think, or rather, make systems think.
+2. Q: Who defined AI as the branch of computer science concerned with the automation of intelligent behavior?
+A: Luger (1993)
+3. Q: What is one of the fields that provides a base to AI by providing theories of the relationship between the physical brain and the mental mind?
+A: Philosophy
+4. Q: What is the study of mental faculties through the use of computational models?
+A: Artificial Intelligence (according to Charniak & McDermott, 1985)
+5. Q: What field supports AI to make decisions so as to maximize payoff and make decisions under uncertain circumstances?
+A: Economics
+
+**Multiple-Choice Questions:**
+
+1. Q: What is AI concerned with, according to Luger (1993)?
+A) The study of human behavior
+B) The automation of intelligent behavior
+C) The development of computer programs
+D) The understanding of natural language
+Answer: B) The automation of intelligent behavior
+
+2. Q: Which field provides information related to brain processing, helping AI develop data processing theories?
+A) Mathematics
+B) Neuroscience
+C) Economics
+D) Psychology
+Answer: B) Neuroscience
+
+3. Q: What is the definition of AI according to Rich & Knight (1991)?
+A) The study of how to make computers do things at which, at the moment, people are better
+B) The automation of intelligent behavior
+C) The development of computer programs
+D) The understanding of natural language
+Answer: A) The study of how to make computers do things at which, at the moment, people are better
+
+4. Q: What is one of the activities that AI performs, according to the notes?
+A) Driving an automobile
+B) Solving quadratic equations
+C) Understanding human speech
+D) All of the above
+Answer: D) All of the above
+
+5. Q: Which field gives a strong base to AI to develop concrete and formal rules for drawing valid conclusions?
+A) Philosophy
+B) Mathematics
+C) Economics
+D) Psychology
+Answer: B) Mathematics
