@@ -1,144 +1,62 @@
-# modules/summarizer.py
-import re
-import spacy
-from transformers import pipeline
+import os
+from typing import List
 
-# --- Load spaCy (ensure en_core_web_sm is installed) ---
-nlp = spacy.load("en_core_web_sm")
+_summ_pipeline = None
 
-# --- Use a lighter abstractive summarizer for study notes ---
-study_notes_summarizer = pipeline(
-    "summarization",
-    model="sshleifer/distilbart-cnn-12-6"
-)
 
-# --- Helper functions ---
-def clean_text(text: str) -> str:
-    text = re.sub(r'\s+', ' ', text)
-    text = re.sub(r'(\.\s*){2,}', '. ', text)
-    return text.strip()
-
-def extract_sections(text: str):
-    pattern = r"(Unit\s*-\s*\w+|Problem Solving|Topic:)"
-    parts = re.split(pattern, text)
-    sections = []
-    i = 0
-    while i < len(parts):
-        if re.match(pattern, parts[i]):
-            title = parts[i].strip()
-            content = parts[i+1].strip() if i+1 < len(parts) else ""
-            sections.append((title, content))
-            i += 2
-        else:
-            i += 1
-    if not sections:
-        return [("Document", text)]
-    return sections
-
-def extract_keywords(text: str, top_n: int = 8):
-    doc = nlp(text)
-    keywords = []
-    seen = set()
-    for token in doc:
-        if token.is_alpha and token.pos_ in ("NOUN", "PROPN") and len(token.text) > 3:
-            k = token.text.strip()
-            kl = k.lower()
-            if kl not in seen:
-                keywords.append(k)
-                seen.add(kl)
-            if len(keywords) >= top_n:
-                break
-    return keywords
-
-def find_sentence_for_keyword(text: str, keyword: str) -> str:
-    """
-    Extracts the most relevant sentence for a keyword.
-    Chooses the sentence with highest keyword density (frequency / length).
-    Truncates long sentences to ~25 words for mini-glossary readability.
-    """
-    doc = nlp(text)
-    best_sent = None
-    best_score = 0
-
-    for sent in doc.sents:
-        sent_text = sent.text.strip()
-        count = sent_text.lower().count(keyword.lower())
-        if count == 0:
-            continue
-        score = count / len(sent_text.split())
-        if score > best_score:
-            best_score = score
-            best_sent = sent_text
-
-    if not best_sent:
-        return f"{keyword}: definition not found."
-
-    words = best_sent.split()
-    if len(words) > 25:
-        best_sent = " ".join(words[:25]) + "..."
-
-    return f"{keyword}: {best_sent}"
-
-def generate_definition(keyword: str, content: str) -> str:
-    return find_sentence_for_keyword(content, keyword)
-
-def summarize_section(title: str, content: str) -> str:
-    content = clean_text(content)
-    if not content:
-        return f"**{title}**\n(No content found.)"
-
-    word_count = len(content.split())
-    if word_count < 40:
-        summary = content
-    else:
-        max_len = min(200, max(60, word_count // 2))
-        min_len = min(60, max(20, word_count // 6))
+def get_summarizer():
+    global _summ_pipeline
+    if _summ_pipeline is None:
         try:
-            summary = study_notes_summarizer(
-                content,
-                max_length=max_len,
-                min_length=min_len,
-                do_sample=False
-            )[0]["summary_text"]
+            # lazy import transformers pipeline to avoid heavy import at module import time
+            from transformers import pipeline
+            _summ_pipeline = pipeline("text2text-generation", model="google/flan-t5-small", device=-1)
         except Exception:
-            doc = nlp(content)
-            sents = list(doc.sents)[:2]
-            summary = " ".join([s.text for s in sents]).strip()
+            _summ_pipeline = None
+    return _summ_pipeline
 
-    return f"**{title}**\n{clean_text(summary)}"
+
+def chunk_text(text: str, max_chars: int = 1500):
+    parts = []
+    cur = ""
+    for paragraph in text.split("\n"):
+        if len(cur) + len(paragraph) + 1 > max_chars:
+            if cur:
+                parts.append(cur)
+            cur = paragraph
+        else:
+            cur = cur + "\n" + paragraph if cur else paragraph
+    if cur:
+        parts.append(cur)
+    return parts
+
 
 def summarize_text(text: str):
-    text = clean_text(text)
-    sections = extract_sections(text)
+    """Return a dict with 'quick' and 'full' summaries. Uses HF Flan-T5 small if available, else a naive extractive fallback."""
+    if not text or not text.strip():
+        return {"quick": "", "full": ""}
 
-    # Quick Bullets (extractive)
-    doc = nlp(text)
-    sentence_scores = {}
-    for sent in doc.sents:
-        score = sum(2 if (token.ent_type_ or token.pos_ in ["PROPN", "NOUN"]) else 1 for token in sent)
-        sentence_scores[sent.text.strip()] = score
-    sorted_sentences = sorted(sentence_scores, key=sentence_scores.get, reverse=True)
-    quick_bullets = sorted_sentences[:7]
+    summarizer = get_summarizer()
+    parts = chunk_text(text)
+    outputs = []
+    if summarizer:
+        for p in parts:
+            prompt = f"Summarize the following student note into teacher-style bullets and a short paragraph:\n\n{p}"
+            res = summarizer(prompt, max_length=200, do_sample=False)
+            # transformers' text2text returns different keys for different pipelines; handle both
+            if isinstance(res, list) and len(res) and isinstance(res[0], dict):
+                gen_text = res[0].get("generated_text") or res[0].get("summary_text") or list(res[0].values())[0]
+            else:
+                gen_text = str(res)
+            outputs.append(gen_text)
+        full = "\n\n".join(outputs)
+        quick = "\n".join([o.split(". ")[0] for o in outputs])
+        return {"quick": quick, "full": full}
+    else:
+        # naive fallback: take top-k sentences by length
+        sents = [s.strip() for s in text.replace("\n", " ").split('.') if s.strip()]
+        top = sorted(sents, key=lambda s: -len(s))[:5]
+        quick = "; ".join([t for t in top[:3]])
+        full = "\n\n".join(top)
+        return {"quick": quick, "full": full}
 
-    # Study notes + exam guide
-    study_notes = []
-    exam_guide = []
-    seen_keywords = set()
-
-    for title, content in sections:
-        if not content.strip():
-            continue
-        study_notes.append(summarize_section(title, content))
-        keywords = extract_keywords(content, top_n=8)
-        for kw in keywords:
-            kl = kw.lower()
-            if kl in seen_keywords:
-                continue
-            exam_guide.append(generate_definition(kw, content))
-            seen_keywords.add(kl)
-
-    return {
-        "quick_bullets": quick_bullets,
-        "study_notes": study_notes,
-        "exam_guide": exam_guide
-    }

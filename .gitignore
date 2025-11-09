@@ -1,3 +1,61 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+.env
+.env.*
+
+# IDEs
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python packaging
+build/
+dist/
+*.egg-info/
+
+# Databases / local data / large artifacts
+*.db
+*.sqlite
+*.sqlite3
+ai_class_whisperer.db
+vectorstore.pkl
+vectorstore.faiss
+vectorstore_meta.pkl
+*.pkl
+*.faiss
+uploads/
+data/
+
+# Node
+node_modules/
+
+# Logs
+*.log
+
+# Tests
+.pytest_cache/
+# Environment / secrets
+.env
+
+# Python artifacts
+__pycache__/
+*.pyc
+.venv/
+
+# Data outputs
+/data/*.json
 .venv/
 __pycache__/
 *.pyc

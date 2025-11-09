@@ -1,0 +1,47 @@
+{% extends 'base.html' %}
+{% block content %}
+<h3>{{ note.orig_filename }}</h3>
+<div class="row">
+    <div class="col-md-6">
+        <h5>Original</h5>
+        {% for img in note.images_json %}
+        <img src="/static_uploads/{{ img.path }}" class="img-fluid mb-2" />
+        {% endfor %}
+        <p><a class="btn btn-sm btn-outline-primary" href="/static_uploads/{{ note.file_name }}">Download original</a>
+        </p>
+        <form method="post" action="/note/{{note.id}}/delete" onsubmit="return confirm('Delete this note?');"
+            style="display:inline">
+            <button type="submit" class="btn btn-sm btn-danger">Delete Note</button>
+        </form>
+    </div>
+    <div class="col-md-6">
+        <h5>Extracted Text</h5>
+        <pre style="white-space:pre-wrap;">{{ note.extracted_text }}</pre>
+        <div class="mt-2">
+            <button id="summ-btn" class="btn btn-primary">Summarize</button>
+            <button id="flash-btn" class="btn btn-secondary">Generate Flashcards</button>
+            <button id="index-btn" class="btn btn-outline-success">Add to Tutor Index</button>
+        </div>
+        <div id="results" class="mt-3"></div>
+    </div>
+</div>
+
+<script>
+    document.getElementById('summ-btn').onclick = async () => {
+        const res = await fetch(`/note/{{note.id}}/summarize`, { method: 'POST' });
+        const js = await res.json();
+        document.getElementById('results').innerText = js.full || js.quick || JSON.stringify(js);
+    }
+    document.getElementById('flash-btn').onclick = async () => {
+        const res = await fetch(`/note/{{note.id}}/flashcards`, { method: 'POST' });
+        const js = await res.json();
+        document.getElementById('results').innerText = JSON.stringify(js.cards, null, 2);
+    }
+    document.getElementById('index-btn').onclick = async () => {
+        const res = await fetch(`/note/{{note.id}}/index`, { method: 'POST' });
+        const js = await res.json();
+        document.getElementById('results').innerText = JSON.stringify(js);
+    }
+</script>
+
+{% endblock %}

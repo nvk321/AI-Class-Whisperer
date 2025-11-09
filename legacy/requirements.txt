@@ -1,0 +1,28 @@
+flask>=2.0
+pillow
+pdf2image
+pytesseract
+easyocr
+transformers
+sentence-transformers
+torch
+faiss-cpu
+python-dotenv
+pytest
+transformers>=4.35.0
+torch>=2.1.0
+spacy>=3.6.0
+pypdf>=3.14.0
+nltk>=3.9.0
+tqdm>=4.66.0
+sentencepiece>=0.1.99
+python-docx>=0.8.12
+pytesseract>=0.3.12
+Pillow>=10.0.0
+faiss-cpu>=1.7.4
+pyperclip>=1.8
+openai>=0.27.0     # OpenAI API access
+tiktoken>=0.4.0    # Required by OpenAI embeddings
+sentence-transformers>=2.2.2
+langchain>=0.2.0
+langchain-community>=0.0.1

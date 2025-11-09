@@ -1,0 +1,18 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Notes Library</h2>
+<div class="list-group">
+    {% for n in notes %}
+    <a href="/note/{{n.id}}" class="list-group-item list-group-item-action">
+        <div class="d-flex w-100 justify-content-between">
+            <h5 class="mb-1">{{ n.orig_filename }}</h5>
+            <small>{{ n.created_at }}</small>
+        </div>
+        <p class="mb-1">{{ n.preview }}</p>
+        <small>{{ n.subject }} / {{ n.topic }} — uploaded by {{ n.uploader }}</small>
+    </a>
+    {% else %}
+    <p>No notes found.</p>
+    {% endfor %}
+</div>
+{% endblock %}

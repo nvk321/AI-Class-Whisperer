@@ -1,0 +1,21 @@
+{% extends 'base.html' %}
+{% block content %}
+<div class="row">
+    <div class="col-md-8">
+        <h1>AI Class Whisperer</h1>
+        <p class="lead">Upload handwritten or typed notes, extract text, summarize, generate flashcards, and chat with a
+            tutor.</p>
+        <a class="btn btn-primary" href="/upload">Upload a Note</a>
+        <a class="btn btn-secondary" href="/notes">Browse Notes</a>
+    </div>
+    <div class="col-md-4">
+        <h5>Quick Search</h5>
+        <form action="/notes" method="get">
+            <div class="input-group mb-3">
+                <input type="text" name="q" class="form-control" placeholder="Search notes...">
+                <button class="btn btn-outline-secondary" type="submit">Search</button>
+            </div>
+        </form>
+    </div>
+</div>
+{% endblock %}

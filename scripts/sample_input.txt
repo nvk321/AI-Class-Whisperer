@@ -1,0 +1,138 @@
+3Jan, 19
+Ch-
+CLASSTIME / Page No:
+Date
+- A bidera amid
+Prolog - language used in practicals.
+{ Programming in logic?
+science through which we make our
+machines intelligent so that they
+Cmidoom behave like humans. I'm
+/ Artificial Intelligence
+{ basic idea is initial thinking process?
+(1) knowledge representation- ways to provide
+wld initial knowledge to machine.
+ARA
+Horadraung fhot
+(2) natural language processing- The language
+used by 2 diff; parties (client orserver)
+must be compatible.
+A
+pattib at 2140
+(3) logic building - we have certain rules to build
+logie. Without knowledge, a system t
+can't be intelligent. eg. distributive law,
+transitive law. de it the
+A that IA
+A 18.
+(4) Adoptability to current environment - The machine
+test adopts to changing situations, using
+→
+th
+JA- sensors (eg - camera of robots), activators.
+Artificial- something which we create by
+bangunder love
+ourselves.
+w
+
+PUDO
+CLASSTIME Page No.
+Date
+Scheme on which AI is based-
+Thinking
+humanly. Acting humanly ?
+Thinking
+(machine)
+Siga
+NU Acting (machine)
+NOTE:
+first test in AI was
+Alan Turing
+ated by red
+bword at you f
+Turing Test (no visual contact b/w
+(test encorporating intelligence).
+{ w/o any visual
+A&B)
+contact,
+Ais
+able to
+dusting-
+B
+ed tume
+machine/system.
+Apal
+wish whether interrogateralv
+the systemp
+machine is human or machine, then AI test fails.
+2f A can't distinguish whether Bis human or
+machine, then AI test is successful?
+interrogates B. & N.Basic test to
+WANA
+Total turing Testy
+82) Froutest AI.
+lobiing
+When we have a visual representation
+
+using Java.
+MINITUTLY
+CLASSTIME Page No.
+Date
+among A&B, then it becomes a total
+turing test.
+*
+Cabchas
+-
+amp
+ecidom
+used to check intelligence.
+{ soft boks }
+robots but
+anggo no to wis like ructure
+Jo wolund
+used to differentiate how much good is our
+I
+bord!
+Intelligence.
+of nos,
+Capchas are provided in combination
+letters, words for good websites.
+produces combination of random states.
+(machine).
+Agents - work on AI. Sensed acts on a
+• given environ-
+ment
+The computer must possess the following
+capabilities
+capabilities to behave intelligently:-
+it Natural language processing.
+(2)
+(3) Automated reasoning (feeding logic)
+I nowledge representation.
+(4)
+machine Learning (remembering the logic).
+once built.
+Agent - program that behaves by
+sensing a particular
+condition.
+
+(broad category).
+to
+AI
+machine
+Learning
+CLASSTIME Trage NO.
+Date
+mut
+Deep learning
+To know behaviour of an agent, we need
+to know behaviour of a national age
+ideal agent.
+agent
+(produces ideal behaviour)
+
+no grow
+wow retudmas
+cetudas ent
+V
+beforantin

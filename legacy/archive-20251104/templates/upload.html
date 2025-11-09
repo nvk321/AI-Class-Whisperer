@@ -1,0 +1,36 @@
+{% extends 'base.html' %}
+{% block content %}
+<h2>Upload a Note</h2>
+{% if error %}
+<div class="alert alert-danger" role="alert">
+    {{ error }}<br>
+    On Windows you can install Poppler and set the <code>POPPLER_PATH</code> env var or add Poppler's <code>bin</code>
+    to PATH. See the README for instructions.
+</div>
+{% endif %}
+<form action="/upload" method="post" enctype="multipart/form-data">
+    <div class="mb-3">
+        <label class="form-label">File (PDF or image)</label>
+        <input class="form-control" type="file" name="file" required>
+    </div>
+    <div class="form-check mb-3">
+        <input class="form-check-input" type="checkbox" value="on" id="forceOcr" name="force_ocr">
+        <label class="form-check-label" for="forceOcr">
+            Force OCR (rasterize pages and run OCR even if PDF contains text)
+        </label>
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Subject</label>
+        <input class="form-control" name="subject" placeholder="e.g., Math">
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Topic</label>
+        <input class="form-control" name="topic" placeholder="e.g., Linear Algebra">
+    </div>
+    <div class="mb-3">
+        <label class="form-label">Uploader name</label>
+        <input class="form-control" name="uploader" placeholder="Your name">
+    </div>
+    <button class="btn btn-primary" type="submit">Upload and Process</button>
+</form>
+{% endblock %}
